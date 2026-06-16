@@ -72,3 +72,7 @@ htmlcov/
 # Notebooks
 .ipynb_checkpoints/
 *.ipynb_checkpoints
+
+# Artifatti generati dagli esempi
+cost_log.jsonl
+*.jsonl
