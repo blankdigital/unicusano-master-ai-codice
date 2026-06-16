@@ -39,3 +39,8 @@ python esempio_01.py
 ## Riferimento
 
 Codice di accompagnamento alla Lezione 5 della dispensa Unità 3. Per il contesto teorico e gli esempi guidati, consulta la dispensa nel materiale del corso.
+
+
+## Note di esecuzione
+
+- `esempio_01.py` apre una chat interattiva: dopo `python esempio_01.py` il prompt rimane in attesa di input dell'utente. Per uscire, digita `quit` o premi `Ctrl+C`.

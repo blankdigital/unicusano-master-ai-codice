@@ -42,3 +42,14 @@ python esempio_02.py
 ## Riferimento
 
 Codice di accompagnamento alla Lezione 8 della dispensa Unità 2. Per il contesto teorico e gli esempi guidati, consulta la dispensa nel materiale del corso.
+
+
+## Note di esecuzione
+
+- `esempio_01.py` è uno script di automazione standard, eseguibile con `python esempio_01.py`.
+- `esempio_02.py` (classify_email.py) è progettato per essere chiamato da n8n via CLI, accetta il testo dell'email come argomento:
+
+```bash
+python esempio_02.py "Ciao, vorrei restituire il prodotto..."
+# Output: {"category": "support", "original": "..."}
+```
