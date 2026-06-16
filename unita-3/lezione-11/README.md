@@ -1,37 +1,26 @@
-# Unità 3 — Lezione 11: Agent in Docker
+# Lezione 11: Agent in Docker
 
-Codice di accompagnamento alla lezione. Per la teoria, fare riferimento al capitolo corrispondente della dispensa Unità 3.
+Materiale di codice per la Lezione 11 dell'Unità 3 del Master in AI Marketing & Business Automation, UniCusano.
 
-## Contenuto
+## Setup
 
-Gli esempi di codice di questa lezione vengono pubblicati progressivamente durante l'erogazione del corso. Aggiornare il *repository* con `git pull` prima di ogni sessione per ottenere l'ultima versione.
+## File
 
-## Come eseguire
+### Script shell
 
-1. Assicurarsi di avere completato l'ambiente di sviluppo descritto nell'Unità 2 (Python, *virtual environment*, eventualmente Docker).
-2. Entrare nella cartella della lezione:
-   ```bash
-   cd unita-3/lezione-11
-   ```
-3. Configurare le variabili d'ambiente nel file `.env` (chiavi API LLM, eventuali endpoint locali). Esempio in `.env.example` se presente.
-4. Installare eventuali dipendenze aggiuntive:
-   ```bash
-   pip install -r requirements.txt
-   ```
-5. Eseguire gli script seguendo le indicazioni della dispensa.
+- `script_01.sh`
 
-## Variabili d'ambiente tipiche per l'Unità 3
+### Container
 
-```
-# Esempio: variabili LLM (compilare con valori reali)
-OPENAI_API_KEY=sk-...
-ANTHROPIC_API_KEY=sk-ant-...
-MODEL_NAME=gpt-4o-mini
+- `Dockerfile.1`
+- `Dockerfile.2`
 
-# Opzionale: Ollama locale
-# OLLAMA_BASE_URL=http://localhost:11434
-```
+### Configurazioni YAML
 
-## Sicurezza
+- `docker-compose.2.yml`
+- `docker-compose.3.yml`
+- `docker-compose.yml`
 
-Non committare MAI il file `.env` con valori reali. È protetto dal `.gitignore` globale del progetto.
+## Riferimento
+
+Codice di accompagnamento alla Lezione 11 della dispensa Unità 3. Per il contesto teorico e gli esempi guidati, consulta la dispensa nel materiale del corso.

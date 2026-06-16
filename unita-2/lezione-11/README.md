@@ -1,24 +1,36 @@
-# Unità 2 — Lezione 11: Error Handling in Automations
+# Lezione 11: Gestione degli errori nelle automazioni
 
-Codice di accompagnamento alla lezione. Per la teoria, fare riferimento al capitolo corrispondente della dispensa Unità 2.
+Materiale di codice per la Lezione 11 dell'Unità 2 del Master in AI Marketing & Business Automation, UniCusano.
 
-## Contenuto
+## Setup
 
-Gli esempi di codice di questa lezione vengono pubblicati progressivamente durante l'erogazione del corso. Aggiornare il *repository* con `git pull` prima di ogni sessione per ottenere l'ultima versione.
+Installa le dipendenze Python:
 
-## Come eseguire
+```bash
+python -m venv venv
+source venv/bin/activate  # macOS/Linux
+# .\venv\Scripts\Activate.ps1  # Windows PowerShell
+pip install -r requirements.txt
+```
 
-1. Assicurarsi di essere nella radice del progetto Python con il *virtual environment* attivo (vedi Lezione 1).
-2. Entrare nella cartella della lezione:
-   ```bash
-   cd unita-2/lezione-11
-   ```
-3. Installare eventuali dipendenze aggiuntive elencate nel file `requirements.txt` di lezione, se presente:
-   ```bash
-   pip install -r requirements.txt
-   ```
-4. Eseguire gli script seguendo le indicazioni della dispensa.
+Pacchetti richiesti:
+- `pydantic`
 
-## Prerequisiti specifici
+## File
 
-I prerequisiti generali (Python 3.11+, Git, eventualmente Docker) sono descritti nelle prime lezioni dell'Unità. Eventuali prerequisiti aggiuntivi specifici di questa lezione sono indicati nella sezione corrispondente della dispensa.
+### Codice Python
+
+- `esempio_01.py` — script standalone eseguibile
+- `esempio_02.py` — script standalone eseguibile
+- `frammenti.py` — frammenti didattici dalla dispensa (per la lettura, non eseguibili come modulo)
+
+## Esecuzione
+
+```bash
+python esempio_01.py
+python esempio_02.py
+```
+
+## Riferimento
+
+Codice di accompagnamento alla Lezione 11 della dispensa Unità 2. Per il contesto teorico e gli esempi guidati, consulta la dispensa nel materiale del corso.

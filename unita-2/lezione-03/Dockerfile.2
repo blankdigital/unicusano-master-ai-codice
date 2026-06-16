@@ -1,0 +1,5 @@
+# Buono: requirements.txt cambia raramente, viene messo in cache.
+# Le modifiche al codice non costringono a reinstallare pip.
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+COPY . .

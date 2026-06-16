@@ -1,0 +1,14 @@
+# config.yaml
+extraction:
+  text_limit_chars: 2000
+  min_text_length: 100
+
+classification:
+  model: "gpt-4o-mini"
+  temperature: 0
+  categories: ["invoice", "contract", "report", "other"]
+
+processing:
+  parallel_workers: 4
+  retry_attempts: 3
+  retry_base_delay_seconds: 1

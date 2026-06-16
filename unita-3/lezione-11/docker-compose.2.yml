@@ -1,0 +1,11 @@
+services:
+  agent-api:
+    # ...
+    volumes:
+      - agent_logs:/app/logs
+      - chroma_data:/app/chroma_db
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "5"

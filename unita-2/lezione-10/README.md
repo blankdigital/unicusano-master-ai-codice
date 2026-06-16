@@ -1,24 +1,5 @@
-# Unità 2 — Lezione 10: Workflow complessi in n8n
+# Lezione 10: Workflow complessi in n8n
 
-Codice di accompagnamento alla lezione. Per la teoria, fare riferimento al capitolo corrispondente della dispensa Unità 2.
+Materiale di codice per la Lezione 10 dell'Unità 2 del Master in AI Marketing & Business Automation, UniCusano.
 
-## Contenuto
-
-Gli esempi di codice di questa lezione vengono pubblicati progressivamente durante l'erogazione del corso. Aggiornare il *repository* con `git pull` prima di ogni sessione per ottenere l'ultima versione.
-
-## Come eseguire
-
-1. Assicurarsi di essere nella radice del progetto Python con il *virtual environment* attivo (vedi Lezione 1).
-2. Entrare nella cartella della lezione:
-   ```bash
-   cd unita-2/lezione-10
-   ```
-3. Installare eventuali dipendenze aggiuntive elencate nel file `requirements.txt` di lezione, se presente:
-   ```bash
-   pip install -r requirements.txt
-   ```
-4. Eseguire gli script seguendo le indicazioni della dispensa.
-
-## Prerequisiti specifici
-
-I prerequisiti generali (Python 3.11+, Git, eventualmente Docker) sono descritti nelle prime lezioni dell'Unità. Eventuali prerequisiti aggiuntivi specifici di questa lezione sono indicati nella sezione corrispondente della dispensa.
+Questa lezione non contiene codice eseguibile (lezione concettuale o di pratica con strumenti GUI). Vedi la dispensa.

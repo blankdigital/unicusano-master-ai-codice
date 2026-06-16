@@ -1,24 +1,20 @@
-# Unità 2 — Lezione 02: Git & GitHub Essentials
+# Lezione 2: Git e GitHub: l'essenziale
 
-Codice di accompagnamento alla lezione. Per la teoria, fare riferimento al capitolo corrispondente della dispensa Unità 2.
+Materiale di codice per la Lezione 2 dell'Unità 2 del Master in AI Marketing & Business Automation, UniCusano.
 
-## Contenuto
+## Setup
 
-Gli esempi di codice di questa lezione vengono pubblicati progressivamente durante l'erogazione del corso. Aggiornare il *repository* con `git pull` prima di ogni sessione per ottenere l'ultima versione.
+## File
 
-## Come eseguire
+### Script shell
 
-1. Assicurarsi di essere nella radice del progetto Python con il *virtual environment* attivo (vedi Lezione 1).
-2. Entrare nella cartella della lezione:
-   ```bash
-   cd unita-2/lezione-02
-   ```
-3. Installare eventuali dipendenze aggiuntive elencate nel file `requirements.txt` di lezione, se presente:
-   ```bash
-   pip install -r requirements.txt
-   ```
-4. Eseguire gli script seguendo le indicazioni della dispensa.
+- `comandi.sh` — comandi rapidi dalla dispensa (riferimento)
+- `script_01.sh`
+- `script_02.sh`
+- `script_03.sh`
+- `script_04.sh`
+- `script_05.sh`
 
-## Prerequisiti specifici
+## Riferimento
 
-I prerequisiti generali (Python 3.11+, Git, eventualmente Docker) sono descritti nelle prime lezioni dell'Unità. Eventuali prerequisiti aggiuntivi specifici di questa lezione sono indicati nella sezione corrispondente della dispensa.
+Codice di accompagnamento alla Lezione 2 della dispensa Unità 2. Per il contesto teorico e gli esempi guidati, consulta la dispensa nel materiale del corso.

@@ -1,24 +1,29 @@
-# Unità 2 — Lezione 12: Docker per automazioni
+# Lezione 12: Docker per automazioni
 
-Codice di accompagnamento alla lezione. Per la teoria, fare riferimento al capitolo corrispondente della dispensa Unità 2.
+Materiale di codice per la Lezione 12 dell'Unità 2 del Master in AI Marketing & Business Automation, UniCusano.
 
-## Contenuto
+## Setup
 
-Gli esempi di codice di questa lezione vengono pubblicati progressivamente durante l'erogazione del corso. Aggiornare il *repository* con `git pull` prima di ogni sessione per ottenere l'ultima versione.
+## File
 
-## Come eseguire
+### Script shell
 
-1. Assicurarsi di essere nella radice del progetto Python con il *virtual environment* attivo (vedi Lezione 1).
-2. Entrare nella cartella della lezione:
-   ```bash
-   cd unita-2/lezione-12
-   ```
-3. Installare eventuali dipendenze aggiuntive elencate nel file `requirements.txt` di lezione, se presente:
-   ```bash
-   pip install -r requirements.txt
-   ```
-4. Eseguire gli script seguendo le indicazioni della dispensa.
+- `comandi.sh` — comandi rapidi dalla dispensa (riferimento)
+- `script_01.sh`
+- `script_02.sh`
 
-## Prerequisiti specifici
+### Container
 
-I prerequisiti generali (Python 3.11+, Git, eventualmente Docker) sono descritti nelle prime lezioni dell'Unità. Eventuali prerequisiti aggiuntivi specifici di questa lezione sono indicati nella sezione corrispondente della dispensa.
+- `Dockerfile.1`
+- `Dockerfile.2`
+- `Dockerfile.3`
+- `Dockerfile.4`
+
+### Configurazioni YAML
+
+- `docker-compose.2.yml`
+- `docker-compose.yml`
+
+## Riferimento
+
+Codice di accompagnamento alla Lezione 12 della dispensa Unità 2. Per il contesto teorico e gli esempi guidati, consulta la dispensa nel materiale del corso.

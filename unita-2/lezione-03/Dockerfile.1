@@ -1,0 +1,16 @@
+# Immagine base: Python 3.11 in versione leggera
+FROM python:3.11-slim
+
+# Cartella di lavoro dentro il container
+WORKDIR /app
+
+# Copia e installa le dipendenze (layer caching: se requirements.txt
+# non cambia, Docker riusa questo layer senza reinstallare)
+COPY requirements.txt .
+RUN pip install -r requirements.txt
+
+# Copia il codice
+COPY . .
+
+# Comando di avvio
+CMD ["python", "script.py"]

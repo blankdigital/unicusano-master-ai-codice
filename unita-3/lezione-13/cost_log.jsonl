@@ -1,0 +1,3 @@
+{"timestamp": "2026-06-16T16:06:18.374181+00:00", "model": "gpt-4o-mini", "input_tokens": 500, "output_tokens": 200, "cost_usd": 0.000195, "task": "classify"}
+{"timestamp": "2026-06-16T16:06:18.374181+00:00", "model": "gpt-4o-mini", "input_tokens": 1000, "output_tokens": 500, "cost_usd": 0.00045, "task": "generate"}
+{"timestamp": "2026-06-16T16:06:18.375182+00:00", "model": "gpt-4o", "input_tokens": 2000, "output_tokens": 1000, "cost_usd": 0.015, "task": "analyze"}

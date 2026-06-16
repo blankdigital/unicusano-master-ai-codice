@@ -1,0 +1,4 @@
+agent_from_scratch
+fastapi
+pydantic
+python-dotenv

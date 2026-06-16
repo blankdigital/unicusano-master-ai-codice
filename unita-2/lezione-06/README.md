@@ -1,24 +1,57 @@
-# Unità 2 — Lezione 06: Document Intelligence con Python
+# Lezione 6: Intelligenza documentale con Python
 
-Codice di accompagnamento alla lezione. Per la teoria, fare riferimento al capitolo corrispondente della dispensa Unità 2.
+Materiale di codice per la Lezione 6 dell'Unità 2 del Master in AI Marketing & Business Automation, UniCusano.
 
-## Contenuto
+## Setup
 
-Gli esempi di codice di questa lezione vengono pubblicati progressivamente durante l'erogazione del corso. Aggiornare il *repository* con `git pull` prima di ogni sessione per ottenere l'ultima versione.
+Installa le dipendenze Python:
 
-## Come eseguire
+```bash
+python -m venv venv
+source venv/bin/activate  # macOS/Linux
+# .\venv\Scripts\Activate.ps1  # Windows PowerShell
+pip install -r requirements.txt
+```
 
-1. Assicurarsi di essere nella radice del progetto Python con il *virtual environment* attivo (vedi Lezione 1).
-2. Entrare nella cartella della lezione:
-   ```bash
-   cd unita-2/lezione-06
-   ```
-3. Installare eventuali dipendenze aggiuntive elencate nel file `requirements.txt` di lezione, se presente:
-   ```bash
-   pip install -r requirements.txt
-   ```
-4. Eseguire gli script seguendo le indicazioni della dispensa.
+Pacchetti richiesti:
+- `Pillow`
+- `PyPDF2`
+- `openai`
+- `pydantic`
+- `pytesseract`
 
-## Prerequisiti specifici
+Copia `.env.example` come `.env` e compila le variabili:
 
-I prerequisiti generali (Python 3.11+, Git, eventualmente Docker) sono descritti nelle prime lezioni dell'Unità. Eventuali prerequisiti aggiuntivi specifici di questa lezione sono indicati nella sezione corrispondente della dispensa.
+```bash
+cp .env.example .env
+# Modifica .env con i tuoi valori
+```
+
+## File
+
+### Codice Python
+
+- `esempio_01.py` — script standalone eseguibile
+- `esempio_02.py` — script standalone eseguibile
+- `esempio_03.py` — script standalone eseguibile
+- `esempio_04.py` — script standalone eseguibile
+- `esempio_05.py` — script standalone eseguibile
+- `esempio_06.py` — script standalone eseguibile
+- `esempio_07.py` — script standalone eseguibile
+- `frammenti.py` — frammenti didattici dalla dispensa (per la lettura, non eseguibili come modulo)
+
+## Esecuzione
+
+```bash
+python esempio_01.py
+python esempio_02.py
+python esempio_03.py
+python esempio_04.py
+python esempio_05.py
+python esempio_06.py
+python esempio_07.py
+```
+
+## Riferimento
+
+Codice di accompagnamento alla Lezione 6 della dispensa Unità 2. Per il contesto teorico e gli esempi guidati, consulta la dispensa nel materiale del corso.

@@ -1,0 +1,36 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Variabili sensibili
+.env
+.env.local
+*.key
+credentials.json
+
+# Database locali e log
+*.db
+*.sqlite
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Output di build / artefatti
+dist/
+build/
+*.egg-info/

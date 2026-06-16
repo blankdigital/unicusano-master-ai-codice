@@ -1,0 +1,9 @@
+networks:
+  frontend:
+  backend:
+
+services:
+  api:
+    networks: [frontend, backend]
+  db:
+    networks: [backend]  # invisibile dal frontend

@@ -1,0 +1,74 @@
+# Secrets - MAI committare
+.env
+.env.local
+.env.*.local
+*.key
+*credentials*
+secrets/
+.secrets/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+__pypackages__/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# IDE
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.swp
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Docker
+*.tar
+docker-compose.override.yml
+
+# n8n local data
+n8n_data/
+
+# Vector store local data
+chroma_db/
+faiss_index/
+vector_store/
+
+# Test
+.coverage
+htmlcov/
+.tox/
+
+# Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints

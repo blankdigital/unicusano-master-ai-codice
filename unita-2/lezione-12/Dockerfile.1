@@ -1,0 +1,12 @@
+FROM python:3.11-slim
+
+WORKDIR /app
+
+# Installa dipendenze prima del codice (layer caching)
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+COPY pdf_automation.py .
+# MAI copiare .env nell'immagine: i secrets passano via environment
+
+CMD ["python", "pdf_automation.py"]

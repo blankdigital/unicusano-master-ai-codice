@@ -1,24 +1,24 @@
-# Unità 2 — Lezione 01: Python Environment Setup
+# Lezione 1: Setup dell'ambiente Python
 
-Codice di accompagnamento alla lezione. Per la teoria, fare riferimento al capitolo corrispondente della dispensa Unità 2.
+Materiale di codice per la Lezione 1 dell'Unità 2 del Master in AI Marketing & Business Automation, UniCusano.
 
-## Contenuto
+## Setup
 
-Gli esempi di codice di questa lezione vengono pubblicati progressivamente durante l'erogazione del corso. Aggiornare il *repository* con `git pull` prima di ogni sessione per ottenere l'ultima versione.
+## File
 
-## Come eseguire
+### Codice Python
 
-1. Assicurarsi di essere nella radice del progetto Python con il *virtual environment* attivo (vedi Lezione 1).
-2. Entrare nella cartella della lezione:
-   ```bash
-   cd unita-2/lezione-01
-   ```
-3. Installare eventuali dipendenze aggiuntive elencate nel file `requirements.txt` di lezione, se presente:
-   ```bash
-   pip install -r requirements.txt
-   ```
-4. Eseguire gli script seguendo le indicazioni della dispensa.
+- `frammenti.py` — frammenti didattici dalla dispensa (per la lettura, non eseguibili come modulo)
 
-## Prerequisiti specifici
+### Script shell
 
-I prerequisiti generali (Python 3.11+, Git, eventualmente Docker) sono descritti nelle prime lezioni dell'Unità. Eventuali prerequisiti aggiuntivi specifici di questa lezione sono indicati nella sezione corrispondente della dispensa.
+- `comandi.sh` — comandi rapidi dalla dispensa (riferimento)
+- `script_01.sh`
+
+### Configurazioni JSON
+
+- `config.json`
+
+## Riferimento
+
+Codice di accompagnamento alla Lezione 1 della dispensa Unità 2. Per il contesto teorico e gli esempi guidati, consulta la dispensa nel materiale del corso.
