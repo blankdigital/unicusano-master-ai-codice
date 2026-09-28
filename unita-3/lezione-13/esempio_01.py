@@ -25,7 +25,7 @@ class CostTracker:
         "gpt-4o": {"input": 2.50, "output": 10.0},
         "gpt-4o-mini": {"input": 0.15, "output": 0.60},
         # Anthropic (consultare: anthropic.com/pricing)
-        "claude-sonnet-4-20250514": {"input": 3.0, "output": 15.0},
+        "claude-sonnet-5": {"input": 2.0, "output": 10.0},
         # Aggiungi altri modelli secondo necessità
     }
 
