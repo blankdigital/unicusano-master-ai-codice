@@ -1,2 +1,4 @@
-agent_from_scratch
+# agent_from_scratch.py e' un modulo locale di questa cartella, non si installa
+openai
+python-dotenv
 pytest
